@@ -34,7 +34,13 @@ app.use('/api/courses', courseRoute);
 app.use("/api/sections", sectionRoutes);
 app.use("/api/lectures", lectureRoutes);
 
+app.get("/", (req, res) => {
+  res.send("Backend Running 🚀");
+});
 
+app.get("/test", (req, res) => {
+  res.send("API working ✅");
+});
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
